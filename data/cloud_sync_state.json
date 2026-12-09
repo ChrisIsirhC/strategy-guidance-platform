@@ -1,11 +1,10 @@
 {
-  "checkedAt": "2026-12-08T18:01:52+08:00",
-  "updatedAt": "2026-12-08T18:01:52+08:00",
-  "slot": "2026-12-08@18",
-  "latestLocal": "261208",
-  "candidateCount": 2,
+  "checkedAt": "2026-12-09T17:59:39+08:00",
+  "updatedAt": "2026-12-09T17:59:39+08:00",
+  "slot": "2026-12-09@08",
+  "latestLocal": "261209",
+  "candidateCount": 1,
   "updatedTabs": [
-    "261208",
     "261209"
   ]
 }
